@@ -5,16 +5,10 @@ import numpy as np
 from prophet import Prophet
 import plotly.express as px
 from sklearn.metrics import mean_absolute_error, mean_squared_error
-import lightgbm as lgb
 
-# Cell 3: Upload files (if not in Colab yet)
-from google.colab import files
-uploaded = files.upload()
+
 # Upload train.csv, test.csv, features.csv, sales.csv
 
-# Cell 3: Upload files (if not in Colab yet)
-from google.colab import files
-uploaded = files.upload()
 # Upload train.csv, test.csv, features.csv, sales.csv
 
 # Cell 4: Load datasets
